@@ -486,7 +486,7 @@ def render_prediction_card(*, category: str, category_label: str, text: str, dis
     d = ImageDraw.Draw(img)
     d.polygon(star_points(540, 210, 80, 33), fill=GOLD)
     d.rounded_rectangle((40, 40, size - 40, size - 40), radius=40, outline=GOLD, width=4)
-    draw_centered(d, 330, "✦ 2027 ✦", font("serif_bold", 60), GOLD, size)
+    draw_centered(d, 330, "2027", font("serif_bold", 60), GOLD, size)
     draw_centered(d, 410, category_label, font("sans_bold", 40), SNOW, size)
     lines, fnt, line_h = fit_text_block(d, text, "serif_bold", size - 220, 380, start=50)
     y = 500 + max(0, (380 - len(lines) * line_h) // 2)
