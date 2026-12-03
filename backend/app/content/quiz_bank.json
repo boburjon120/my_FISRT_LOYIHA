@@ -1,0 +1,72 @@
+{
+  "color": {
+    "uz": {"q": "Mening sevimli rangim qaysi?", "o": ["Ko‘k", "Qizil", "Yashil", "Qora"]},
+    "ru": {"q": "Мой любимый цвет?", "o": ["Синий", "Красный", "Зелёный", "Чёрный"]},
+    "en": {"q": "What is my favorite color?", "o": ["Blue", "Red", "Green", "Black"]}
+  },
+  "food": {
+    "uz": {"q": "Mening sevimli taomim?", "o": ["Osh", "Pitsa", "Manti", "Sushi"]},
+    "ru": {"q": "Моё любимое блюдо?", "o": ["Плов", "Пицца", "Манты", "Суши"]},
+    "en": {"q": "What is my favorite food?", "o": ["Plov", "Pizza", "Dumplings", "Sushi"]}
+  },
+  "travel": {
+    "uz": {"q": "Qayerga sayohat qilishni xohlayman?", "o": ["Parij", "Dubay", "Tokio", "Istanbul"]},
+    "ru": {"q": "Куда я хочу поехать?", "o": ["Париж", "Дубай", "Токио", "Стамбул"]},
+    "en": {"q": "Where do I want to travel?", "o": ["Paris", "Dubai", "Tokyo", "Istanbul"]}
+  },
+  "dream": {
+    "uz": {"q": "Mening eng katta orzuim nima?", "o": ["O‘z biznesim", "Dunyo bo‘ylab sayohat", "Mashhur bo‘lish", "Baxtli oila"]},
+    "ru": {"q": "Моя самая большая мечта?", "o": ["Свой бизнес", "Кругосветное путешествие", "Стать известным", "Счастливая семья"]},
+    "en": {"q": "What is my biggest dream?", "o": ["My own business", "Travel the world", "Become famous", "A happy family"]}
+  },
+  "hobby": {
+    "uz": {"q": "Mening sevimli mashg‘ulotim?", "o": ["Kitob o‘qish", "Sport", "O‘yinlar", "Musiqa"]},
+    "ru": {"q": "Моё любимое хобби?", "o": ["Чтение", "Спорт", "Игры", "Музыка"]},
+    "en": {"q": "What is my favorite hobby?", "o": ["Reading", "Sports", "Gaming", "Music"]}
+  },
+  "season": {
+    "uz": {"q": "Yilning qaysi fasli menga yoqadi?", "o": ["Qish", "Bahor", "Yoz", "Kuz"]},
+    "ru": {"q": "Какое время года я люблю?", "o": ["Зима", "Весна", "Лето", "Осень"]},
+    "en": {"q": "Which season do I love most?", "o": ["Winter", "Spring", "Summer", "Autumn"]}
+  },
+  "drink": {
+    "uz": {"q": "Qaysi ichimlikni afzal ko‘raman?", "o": ["Choy", "Qahva", "Sharbat", "Kakao"]},
+    "ru": {"q": "Какой напиток я предпочитаю?", "o": ["Чай", "Кофе", "Сок", "Какао"]},
+    "en": {"q": "Which drink do I prefer?", "o": ["Tea", "Coffee", "Juice", "Hot chocolate"]}
+  },
+  "pet": {
+    "uz": {"q": "Qaysi uy hayvonini yoqtiraman?", "o": ["Mushuk", "It", "To‘tiqush", "Baliq"]},
+    "ru": {"q": "Какое домашнее животное мне нравится?", "o": ["Кошка", "Собака", "Попугай", "Рыбка"]},
+    "en": {"q": "Which pet do I like most?", "o": ["Cat", "Dog", "Parrot", "Fish"]}
+  },
+  "movie": {
+    "uz": {"q": "Qaysi janrdagi filmlarni ko‘raman?", "o": ["Komediya", "Jangari", "Melodrama", "Fantastika"]},
+    "ru": {"q": "Какие фильмы я смотрю?", "o": ["Комедии", "Боевики", "Мелодрамы", "Фантастику"]},
+    "en": {"q": "What movie genre do I watch?", "o": ["Comedy", "Action", "Romance", "Sci-fi"]}
+  },
+  "morning": {
+    "uz": {"q": "Men ertalab qanday odamman?", "o": ["Erta turaman", "Kech turaman", "Budilnikni o‘chiraman", "Umuman uxlamayman"]},
+    "ru": {"q": "Какой я по утрам?", "o": ["Встаю рано", "Встаю поздно", "Выключаю будильник", "Вообще не сплю"]},
+    "en": {"q": "What am I like in the morning?", "o": ["Early bird", "Late riser", "Snooze button master", "I never sleep"]}
+  },
+  "gift": {
+    "uz": {"q": "Yangi yilga qanday sovg‘a xohlayman?", "o": ["Telefon", "Kitob", "Sayohat", "Shirinliklar"]},
+    "ru": {"q": "Какой подарок я хочу на Новый год?", "o": ["Телефон", "Книгу", "Путешествие", "Сладости"]},
+    "en": {"q": "What gift do I want for New Year?", "o": ["A phone", "A book", "A trip", "Sweets"]}
+  },
+  "superpower": {
+    "uz": {"q": "Qaysi super kuchni tanlagan bo‘lardim?", "o": ["Uchish", "Ko‘rinmas bo‘lish", "Vaqtni to‘xtatish", "Fikr o‘qish"]},
+    "ru": {"q": "Какую суперсилу я бы выбрал(а)?", "o": ["Летать", "Невидимость", "Останавливать время", "Читать мысли"]},
+    "en": {"q": "Which superpower would I choose?", "o": ["Flying", "Invisibility", "Stopping time", "Reading minds"]}
+  },
+  "music": {
+    "uz": {"q": "Qanday musiqa tinglayman?", "o": ["Pop", "Rep", "Klassik", "Milliy"]},
+    "ru": {"q": "Какую музыку я слушаю?", "o": ["Поп", "Рэп", "Классику", "Народную"]},
+    "en": {"q": "What music do I listen to?", "o": ["Pop", "Rap", "Classical", "Folk"]}
+  },
+  "weekend": {
+    "uz": {"q": "Dam olish kunini qanday o‘tkazaman?", "o": ["Uyda", "Do‘stlar bilan", "Tabiatda", "Ishlab"]},
+    "ru": {"q": "Как я провожу выходные?", "o": ["Дома", "С друзьями", "На природе", "Работаю"]},
+    "en": {"q": "How do I spend my weekend?", "o": ["At home", "With friends", "Outdoors", "Working"]}
+  }
+}

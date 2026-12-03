@@ -1,0 +1,96 @@
+{
+  "trivia": [
+    {
+      "uz": {"q": "Qaysi daraxt odatda Yangi yil archasi sifatida bezatiladi?", "o": ["Qarag‘ay/archa", "Terak", "Olma", "Tol"], "a": 0},
+      "ru": {"q": "Какое дерево обычно наряжают на Новый год?", "o": ["Ель/сосна", "Тополь", "Яблоня", "Ива"], "a": 0},
+      "en": {"q": "Which tree is usually decorated for New Year?", "o": ["Fir/pine", "Poplar", "Apple", "Willow"], "a": 0}
+    },
+    {
+      "uz": {"q": "Qorqizning Qorboboga kimligi?", "o": ["Nevarasi", "Opasi", "Qo‘shnisi", "Onasi"], "a": 0},
+      "ru": {"q": "Кем Снегурочка приходится Деду Морозу?", "o": ["Внучкой", "Сестрой", "Соседкой", "Мамой"], "a": 0},
+      "en": {"q": "In Slavic tradition, who is Snegurochka to Ded Moroz?", "o": ["Granddaughter", "Sister", "Neighbour", "Mother"], "a": 0}
+    },
+    {
+      "uz": {"q": "Yilda nechta oy bor?", "o": ["10", "11", "12", "13"], "a": 2},
+      "ru": {"q": "Сколько месяцев в году?", "o": ["10", "11", "12", "13"], "a": 2},
+      "en": {"q": "How many months are in a year?", "o": ["10", "11", "12", "13"], "a": 2}
+    },
+    {
+      "uz": {"q": "Qor parchasining odatda nechta nuri bo‘ladi?", "o": ["4", "5", "6", "8"], "a": 2},
+      "ru": {"q": "Сколько лучей обычно у снежинки?", "o": ["4", "5", "6", "8"], "a": 2},
+      "en": {"q": "How many points does a snowflake usually have?", "o": ["4", "5", "6", "8"], "a": 2}
+    },
+    {
+      "uz": {"q": "Qaysi mamlakat Yangi yilni birinchilardan bo‘lib kutib oladi?", "o": ["Kiribati", "Fransiya", "Braziliya", "Kanada"], "a": 0},
+      "ru": {"q": "Какая страна одной из первых встречает Новый год?", "o": ["Кирибати", "Франция", "Бразилия", "Канада"], "a": 0},
+      "en": {"q": "Which country is among the first to welcome the New Year?", "o": ["Kiribati", "France", "Brazil", "Canada"], "a": 0}
+    },
+    {
+      "uz": {"q": "Kiyiklar qaysi hayvonlar oilasiga kiradi?", "o": ["Bug‘ular", "Mushuklar", "Ayiqlar", "Itlar"], "a": 0},
+      "ru": {"q": "К какому семейству относятся северные олени?", "o": ["Оленьи", "Кошачьи", "Медвежьи", "Псовые"], "a": 0},
+      "en": {"q": "Reindeer belong to which animal family?", "o": ["Deer", "Cats", "Bears", "Dogs"], "a": 0}
+    },
+    {
+      "uz": {"q": "Suv necha darajada muzlaydi (Selsiy)?", "o": ["0°", "10°", "-10°", "4°"], "a": 0},
+      "ru": {"q": "При какой температуре замерзает вода (°C)?", "o": ["0°", "10°", "-10°", "4°"], "a": 0},
+      "en": {"q": "At what temperature does water freeze (°C)?", "o": ["0°", "10°", "-10°", "4°"], "a": 0}
+    },
+    {
+      "uz": {"q": "Yangi yil kechasi soat nechada qo‘ng‘iroq chalinadi?", "o": ["22:00", "23:00", "00:00", "01:00"], "a": 2},
+      "ru": {"q": "Во сколько бьют куранты в новогоднюю ночь?", "o": ["22:00", "23:00", "00:00", "01:00"], "a": 2},
+      "en": {"q": "At what time do the bells ring on New Year's Eve?", "o": ["22:00", "23:00", "00:00", "01:00"], "a": 2}
+    },
+    {
+      "uz": {"q": "Qaysi sayyora Quyoshga eng yaqin?", "o": ["Merkuriy", "Venera", "Yer", "Mars"], "a": 0},
+      "ru": {"q": "Какая планета ближе всех к Солнцу?", "o": ["Меркурий", "Венера", "Земля", "Марс"], "a": 0},
+      "en": {"q": "Which planet is closest to the Sun?", "o": ["Mercury", "Venus", "Earth", "Mars"], "a": 0}
+    },
+    {
+      "uz": {"q": "Qorbobo an’anaviy ravishda qanday rangdagi kiyimda bo‘ladi?", "o": ["Qizil yoki ko‘k", "Yashil", "Sariq", "Qora"], "a": 0},
+      "ru": {"q": "Какого цвета традиционно шуба Деда Мороза?", "o": ["Красная или синяя", "Зелёная", "Жёлтая", "Чёрная"], "a": 0},
+      "en": {"q": "What colour is Father Frost's coat traditionally?", "o": ["Red or blue", "Green", "Yellow", "Black"], "a": 0}
+    },
+    {
+      "uz": {"q": "2027-yil qaysi hafta kunidan boshlanadi?", "o": ["Juma", "Dushanba", "Shanba", "Yakshanba"], "a": 0},
+      "ru": {"q": "С какого дня недели начинается 2027 год?", "o": ["Пятница", "Понедельник", "Суббота", "Воскресенье"], "a": 0},
+      "en": {"q": "Which weekday does 2027 begin on?", "o": ["Friday", "Monday", "Saturday", "Sunday"], "a": 0}
+    },
+    {
+      "uz": {"q": "Fevral oyida kabisa yilida necha kun bo‘ladi?", "o": ["28", "29", "30", "31"], "a": 1},
+      "ru": {"q": "Сколько дней в феврале високосного года?", "o": ["28", "29", "30", "31"], "a": 1},
+      "en": {"q": "How many days does February have in a leap year?", "o": ["28", "29", "30", "31"], "a": 1}
+    }
+  ],
+  "challenges": {
+    "uz": [
+      "Guruhga eng sevimli Yangi yil qo‘shig‘ingizdan bir satr yozing! 🎵",
+      "Keyingi 10 daqiqada 3 nafar do‘stingizga Yangi yil tabrigi yuboring! 💌",
+      "2026-yilgi eng kulgili voqeangizni gapirib bering! 😂",
+      "Faqat emojilar bilan 2027-yilgi rejangizni yozing! 🎯",
+      "Guruhdagi bir kishiga samimiy maqtov yozing! 🌟",
+      "Bayram dasturxoningizning surati yoki tavsifini ulashing! 🍲",
+      "2027-yil uchun bitta va’dangizni yozing! ✍️",
+      "Qorboboga xat yozing — 3 ta jumlada! 🎅"
+    ],
+    "ru": [
+      "Напишите в чат строчку из любимой новогодней песни! 🎵",
+      "В ближайшие 10 минут отправьте поздравления трём друзьям! 💌",
+      "Расскажите самую смешную историю 2026 года! 😂",
+      "Опишите свои планы на 2027 только эмодзи! 🎯",
+      "Сделайте искренний комплимент кому-нибудь из группы! 🌟",
+      "Поделитесь фото или описанием праздничного стола! 🍲",
+      "Напишите одно обещание себе на 2027 год! ✍️",
+      "Напишите письмо Деду Морозу — в трёх предложениях! 🎅"
+    ],
+    "en": [
+      "Post a line from your favourite New Year song! 🎵",
+      "Send New Year wishes to three friends in the next 10 minutes! 💌",
+      "Share the funniest story of your 2026! 😂",
+      "Describe your 2027 plans using only emoji! 🎯",
+      "Give a sincere compliment to someone in this group! 🌟",
+      "Share a photo or description of your holiday table! 🍲",
+      "Write one promise to yourself for 2027! ✍️",
+      "Write a letter to Father Frost — in three sentences! 🎅"
+    ]
+  }
+}
