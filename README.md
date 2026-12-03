@@ -46,7 +46,7 @@ backend/
     utils/              # initData validation, tokens, rate limiter, text helpers
   alembic/              # migrations
   Dockerfile
-frontend/               # React + TypeScript Mini App (Vite), nginx config
+frontend/               # React + TypeScript Mini App (Vite), nginx config template
 tests/                  # pytest suite: services, API, bot flows, i18n
 scripts/                # backup / restore, dev initData signer
 docs/                   # architecture, security, deployment, decisions
@@ -76,7 +76,7 @@ docker compose up -d --build
 
 This starts PostgreSQL, Redis, a one-shot `migrate` job (`alembic upgrade head`), the API, the bot (long polling) and the frontend. The frontend is nginx on `HTTP_PORT` (default 8080); it serves the Mini App and proxies `/api` to the API.
 
-Telegram only opens Mini Apps over **HTTPS**. Put a TLS-terminating reverse proxy (Caddy, Traefik, nginx with Let's Encrypt, or a tunnel) in front of port 8080. Set that URL as `WEBAPP_URL` and in @BotFather (*Bot Settings → Configure Mini App*). See [docs/deployment.md](docs/deployment.md).
+Telegram only opens Mini Apps over **HTTPS**. Put a TLS-terminating reverse proxy (Caddy, Traefik, nginx with Let's Encrypt, or a tunnel) in front of port 8080. Set that URL as `WEBAPP_URL` and in @BotFather (*Bot Settings → Configure Mini App*). See [docs/deployment.md](docs/deployment.md) for a VPS, or [docs/deploy-railway.md](docs/deploy-railway.md) (Uzbek) for a step-by-step Railway guide with a custom domain.
 
 ## Local development
 

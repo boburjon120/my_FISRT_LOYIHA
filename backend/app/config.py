@@ -55,6 +55,15 @@ class Settings(BaseSettings):
             return [value]
         return value
 
+    @field_validator("database_url", mode="after")
+    @classmethod
+    def _async_driver(cls, value: str) -> str:
+        """Hosting providers (Railway, Render, Heroku) hand out plain postgres:// URLs; use asyncpg."""
+        for prefix in ("postgres://", "postgresql://"):
+            if value.startswith(prefix):
+                return "postgresql+asyncpg://" + value[len(prefix):]
+        return value
+
     @property
     def bot_link(self) -> str:
         return f"https://t.me/{self.bot_username}"

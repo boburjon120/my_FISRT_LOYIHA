@@ -71,3 +71,11 @@ def test_init_data_wrong_token_and_expired_rejected():
         validate_init_data(_signed(), "999:OTHER")
     with pytest.raises(InitDataError):
         validate_init_data(_signed(int(time.time()) - 100_000), BOT_TOKEN, max_age_seconds=3600)
+
+
+def test_database_url_normalized_for_hosting_providers():
+    from app.config import Settings
+
+    assert Settings(database_url="postgres://u:p@h:5432/d").database_url == "postgresql+asyncpg://u:p@h:5432/d"
+    assert Settings(database_url="postgresql://u:p@h/d").database_url == "postgresql+asyncpg://u:p@h/d"
+    assert Settings(database_url="sqlite+aiosqlite:///t.db").database_url == "sqlite+aiosqlite:///t.db"

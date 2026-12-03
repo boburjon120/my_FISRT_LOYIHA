@@ -24,5 +24,6 @@ RUN useradd --create-home --uid 10001 qorbobo
 USER qorbobo
 
 EXPOSE 8000
-# Default command runs the API; docker-compose overrides it for the bot and migrate services.
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers", "--forwarded-allow-ips", "*"]
+# Default command runs the API; docker-compose / Railway override it for the bot and migrations.
+# PORT is set by hosting platforms such as Railway; HOST=:: enables IPv6 private networking there.
+CMD ["sh", "-c", "exec uvicorn app.main:app --host \"${HOST:-0.0.0.0}\" --port \"${PORT:-8000}\" --proxy-headers --forwarded-allow-ips '*'"]

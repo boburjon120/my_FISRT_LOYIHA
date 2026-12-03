@@ -11,6 +11,10 @@ ENV VITE_API_URL=$VITE_API_URL \
 RUN npm run build
 
 FROM nginx:1.27-alpine
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+# The official image renders /etc/nginx/templates/*.template with envsubst at startup.
+# PORT is set by hosting platforms (Railway); API_UPSTREAM points at the API service.
+ENV PORT=80 \
+    API_UPSTREAM=http://api:8000
+COPY nginx/default.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80
