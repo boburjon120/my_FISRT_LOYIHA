@@ -8,4 +8,5 @@ aiosqlite==0.22.1
 alembic==1.20.1
 pydantic==2.13.5
 pydantic-settings==2.16.3
-Pillow==13.0.0.post1
+Pillow==13.0.0
+redis==8.2.0
